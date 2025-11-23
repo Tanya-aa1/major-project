@@ -8,7 +8,8 @@ data/preprocessed/*
 models/*.keras
 models/*.h5
 models/*.save
-
+models/*.pkl
+models/*.joblib
 # Python cache
 __pycache__/
 *.pyc

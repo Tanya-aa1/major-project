@@ -4,3 +4,7 @@ scipy
 matplotlib
 scikit-learn
 tensorflow
+streamlit
+joblib
+fpdf
+tensorflow==2.17.0
